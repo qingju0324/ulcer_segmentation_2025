@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env / local configs
+venv/
+.env
+*.log
+
+# Large data & models
+data/
+data_foot_ulcer/
+models/
+outputs/
+
+# Checkpoints, weights
+*.pth
+*.pt
+*.ckpt
+
+# Excel 
+*.xlsx
